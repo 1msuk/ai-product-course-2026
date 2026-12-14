@@ -19,4 +19,4 @@
 
 ## AI 서비스 탐색 참고 자료
 - [AI 서비스 탐색 가이드](ai-service-examples.md) — GitHub에서 바로 읽기
-- [웹페이지 HTML 원본](ai-service-explorer.html) — 다운로드 후 브라우저에서 열기
+- [AI 서비스 탐색 웹페이지 바로 열기](https://goodssam777.github.io/ai-product-course-2026/day01/ai-service-explorer.html)
